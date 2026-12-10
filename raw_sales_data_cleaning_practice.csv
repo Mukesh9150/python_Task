@@ -1,0 +1,206 @@
+﻿Order_ID,Order_Date,Customer_Name,Email,City,Product,Category,Quantity,Unit_Price,Discount,Total_Amount,Payment_Method,Order_Status
+ORD1001,2025-03-13,Priya S,priya.s95@gmail.com,Chennai,Notebook,Stationery,2,₹99,5%,₹188.10,UPI,Delivered
+ORD1002,2025-04-22,Sneha,sneha30@gmail.com,Mumbai,Wireless Mouse,Electronics,1,₹599,0%,₹599.00,Net Banking,Delivered
+ORD1003,2025-10-29,Vijay Kumar,vijay.kumar36@gmail.com,Coimbatore,Desk Lamp,Home & Kitchen,2,₹749,15%,"₹1,273.30",UPI,Pending
+ORD1004,2025-06-22,Sanjay,sanjay14@gmail.com,Pune,Notebook,Stationery,2,₹99,5%,₹188.10,UPI,Returned
+ORD1005,2025-01-23,Priya S,priya.s94@gmail.com,Pune,Headphones,Electronics,5,"₹1,799",10%,"₹8,095.50",,Delivered
+ORD1006,2025-10-23,Sanjay,sanjay25@gmail.com,Bengaluru,Notebook,Stationery,5,₹99,10%,₹445.50,UPI,Delivered
+ORD1007,2025-07-14,Meena R,meena.r36@gmail.com,Madurai,Keyboard,Electronics,2,₹899,0%,"₹1,798.00",CASH,Cancelled
+ORD1008,2025-12-26,Rahul Sharma,rahul.sharma88@gmail.com,Bangal ore,Headphones,Electronics,2,"₹1,799",10%,"₹3,238.20",UPI,Pending
+ORD1009,2025-05-19,Vijay Kumar,vijay.kumar82@gmail.com,Coimbatore,Water Bottle,Home & Kitchen,4,₹349,15%,"₹1,186.60",Net Banking,DELIVERD
+ORD1010,2025-07-25,Divya N,divya.n35@gmail.com,Chennai,Backpack,Accessories,1,"₹1,299",10%,missing,UPI,Pending
+ORD1011,2025-11-26,Sneha,sneha59@gmail.com,,Backpack,Accessories,4,"₹1,299",15%,  ,Credit Card,Cancelled
+ORD1012,2025-10-26,Rahul Sharma,rahul.sharma52@gmail.com,Bangal ore,Notebook,Stationery,5,₹99,15%,₹abc,Debit Card,Pending
+ORD1013,2025-03-20,Rahul Sharma,rahul.sharma81@gmail.com,Delhi,Keyboard,Electronics,-1,,0%,₹899.00,Credit Card,Returned
+ORD1014,2025-09-28,Sneha,sneha33@gmail.com,Bengaluru,Desk Lamp,Home & Kitchen,4,₹749,15%,"₹2,546.60",Net Banking,Delivered
+ORD1015,2025-08-11,Priya S,priya.s21@gmail.com,Madurai,Headphones,Electronics,1,"₹1,799",10%,"₹1,619.10",Cash,Delivered
+ORD1016,not available,Karthik,,Hyderabad,Keyboard,Electronics,3,₹899,5%,"₹2,562.15",Credit Card,Delivered
+ORD1017,2025-07-05,,sneha40@gmail.com,Pune,USB Cable,Electronics,1,₹199,0%,₹199.00,Credit Card,Delivered
+ORD1018,2025-09-30,Meena R,meena.r99@gmail.com,Bengaluru,Keyboard,Electronics,4,₹899,0%,"₹3,596.00",Credit Card,Pending
+ORD1019,2025-04-19,  VIJAY KUMAR  ,anitha70@gmail.com,Hyderabad,Notebook,Stationery,5,₹99,,₹420.75,Credit Card,Cancelled
+ORD1020,2025-03-03,Sanjay,sanjay32@gmail.com,Pune,USB Cable,Electronics,5,₹199,15%,₹845.75,Credit Card,Delivered
+ORD1021,2025-01-04,Divya N,divya.n10@gmail.com,Hydrabad,Backpack,Accessories,5,"₹1,299",5%,"₹6,170.25",UPI,Pending
+ORD1022,2025-05-23,Priya S,priya.s86@gmail.com,Chennai,Headphones,Electronics,1,"₹1,799",5%,"₹1,709.05",Cash,Pending
+ORD1023,2025-07-28,,vijay.kumar25@gmail.com,Hyderabad,USB Cable,Electronics,2,₹199,15%,₹338.30,UPI,Delivered
+ORD1024,2025-01-28,Sanjay,sanjay87@gmail.com,Pune,Desk Lamp,Home & Kitchen,4,₹749,15%,"₹2,546.60",UPI,Delivered
+ORD1025,2025-04-08,Sanjay,sanjay69@gmail.com,Pune,Keyboard,Electronics,-1,₹899,5%,"₹1,708.10",Cash,Pending
+ORD1026,2025-02-08,Sanjay,sanjay57@gmail.com,Hyderabad,Notebook,Stationery,4,₹99,5%,₹376.20,Net Banking,Delivered
+ORD1027,2025-07-28,Arun Kumar,arun.kumar63@gmail.com,Chennai,Keyboard,Electronics,2,₹899,5%,"₹1,708.10",Cash,Pending
+ORD1028,2025-07-19,Sanjay,sanjay34@gmail.com,Chennai,Water Bottle,Home & Kitchen,4,₹349,0%,"₹1,396.00",Cash,Cancelled
+ORD1029,2025-04-22,Sanjay,sanjay8@gmail.com,Delhi,Water Bottle,Home & Kitchen,2,₹349,10%,₹628.20,,Delivered
+ORD1030,2025-09-15,Divya N,divya.n68@gmail.com,Chennai,Wireless Mouse,Electronics,5,₹599,15%,"₹2,545.75",Credit Card,Delivered
+ORD1031,2025-12-12,Vijay Kumar,vijay.kumar31@gmail.com,Bengaluru,Water Bottle,Home & Kitchen,1,₹349,,₹349.00,Cash,Delivered
+ORD1032,2025-08-03,Sneha,sneha85@gmail.com,Coimbatore,Wireless Mouse,Electronics,5,₹599,0%,"₹2,995.00",Net Banking,Cancelled
+ORD1033,2025-07-22,,karthik17@gmail.com,Coimbatore,Headphones,Electronics,2,"₹1,799",10%,"₹3,238.20",Debit Card,Returned
+ORD1034,2025-02-07,,divya.n69@gmail.com,Bengaluru,Wireless Mouse,Electronics,4,₹599,0%,"₹2,396.00",Credit Card,Cancelled
+ORD1035,2025-05-26,Rahul Sharma,rahul.sharma21@gmail.com,Pune,Keyboard,Electronics,2,₹899,10%,"₹1,618.20",Cash,Cancelled
+ORD1036,2025-05-16,Sneha,,Chennai,Notebook,Stationery,1,₹99,5%,,UPI,Pending
+ORD1037,12/05/2025,Karthik,karthik82@gmail.com,Madurai,Backpack,Accessories,0,"₹1,299",5%,"₹3,702.15",Debit Card,Returned
+ORD1038,2025-01-23,Karthik,karthik1@gmail.com,Chennai,Keyboard,Electronics,4,₹899,10%,"₹3,236.40",Debit Card,
+ORD1039,2025-10-15,Karthik,karthik2@gmail.com,Hyderabad,USB Cable,Electronics,5,₹199,15%,,UPI,Delivered
+ORD1040,2025-08-09,Rahul Sharma,rahul.sharma17@gmail.com,Chennai,Headphones,Electronics,5,"₹1,799",5%,"₹8,545.25",UPI,Cancelled
+ORD1041,05-21-2025,Divya N,divya.n14@gmail.com,Chennai,Headphones,Electronics,,"₹1,799",5%,"₹3,418.10",Debit Card,Returned
+ORD1042,2025-07-31,Sneha,sneha4@gmail.com,Hyderabad,Backpack,Accessories,2,"₹1,299",5%,"₹2,468.10",Credit Card,Cancelled
+ORD1043,2025-07-15,Sanjay,sanjay5@gmail.com,Coimbatore,Notebook,Stationery,2,₹99,0%,₹198.00,Cash,Pending
+ORD1044,2025-04-25,Meena R,meena.r4@gmail.com,,Headphones,Electronics,3,"₹1,799",5%,"₹5,127.15",Credit Card,Returned
+ORD1045,2025-11-25,Divya N,divya.n66@gmail.com,Madurai,Keyboard,Electronics,3,₹899,10%,"₹2,427.30",Cash,Cancelled
+ORD1046,2025-01-20,Arun Kumar,arun.kumar14@gmail.com,Bengaluru,Notebook,Stationery,2,₹99,10%,₹178.20,Net Banking,Returned
+ORD1047,2025-07-17,Divya N,divya.n74@gmail.com,Pune,Desk Lamp,Home & Kitchen,5,₹749,0%,"₹3,745.00",Credit Card,Cancelled
+ORD1048,2025-07-06,Arun Kumar,arun.kumar56@gmail.com,Mumbai,Wireless Mouse,Electronics,5,₹599,5%,"₹2,845.25",UPI,Cancelled
+ORD1049,2025-12-08,Sneha,sneha53@gmail.com,Pune,Keyboard,Electronics,3,₹899,10%,"₹2,427.30",Debit Card,Returned
+ ord-duplicate ,2025-12-13,Karthik,karthik96@gmail.com,Hyderabad,Backpack,Accessories,4,"₹1,299",15%,"₹4,416.60",Credit Card,Cancelled
+ORD1051,2025-08-09,Sanjay,sanjay75@gmail.com,Chennai,Notebook,Stationery,3,₹99,5%,₹282.15,Net Banking,Cancelled
+ORD1052,2025-03-28,Anitha,anitha85@gmail.com,Delhi,USB Cable,Electronics,2,₹199,15%,₹338.30,UPI,Cancelled
+ORD1053,2025/13/04,Vijay Kumar,vijay.kumar26@gmail.com,Pune,Keyboard,Electronics,2,₹899,10%,"₹1,618.20",Credit Card,Delivered
+ORD1054,2025-08-22,Arun Kumar,arun.kumar54@gmail.com,,USB Cable,Electronics,5,₹199,0%,₹995.00,Net Banking,Pending
+ORD1055,2025-12-02,Sanjay,sanjay89@gmail.com,Delhi,Desk Lamp,Home & Kitchen,2,₹749,5%,"₹1,423.10",UPI,Delivered
+ORD1056,2025-01-26,Sanjay,sanjay72@gmail.com,Coimbatore,Water Bottle,Home & Kitchen,5,₹ 599 ,15%,"₹1,483.25",Credit Card,Delivered
+ORD1057,2025-08-15,Anitha,anitha79@gmail.com,Hyderabad,USB Cable,Electronics,5,₹199,10%,₹895.50,Net Banking,Returned
+ORD1058,2025-05-13,Vijay Kumar,vijay.kumar97@gmail.com,Delhi,Water Bottle,Home & Kitchen,4,₹349,15%,"₹1,186.60",Credit Card,Cancelled
+ORD1059,2025-02-09,Vijay Kumar,vijay.kumar92@gmail.com,Delhi,Backpack,Accessories,3,"₹1,299",15%,"₹3,312.45",Debit Card,Pending
+ORD1060,2025-03-12,Karthik,karthik20@gmail.com,Pune,Headphones,Electronics,5,"₹1,799",0%,"₹8,995.00",Credit Card,Returned
+ORD1061,2025-06-19,Rahul Sharma,rahul.sharma70@gmail.com,Coimbatore,Keyboard,Electronics,4,₹899,15%,"₹3,056.60",Cash,Returned
+ORD1062,2025-10-22,Arun Kumar,arun.kumar49@gmail.com,Coimbatore,Desk Lamp,Home & Kitchen,4,,0%,"₹2,996.00",Cash,Delivered
+ORD1063,2025-09-07,Divya N,divya.n29@gmail.com,Madurai,Desk Lamp,Home & Kitchen,4,₹749,5%,"₹2,846.20",Debit Card,
+ ord-duplicate ,2025-03-26,Anitha,anitha60@gmail.com,Chennai,Desk Lamp,Home & Kitchen,0,₹749,15%,"₹1,909.95",Credit Card,Delivered
+ORD1065,2025-08-25,Sanjay,sanjay24@gmail.com,Chennai,Keyboard,Electronics,4,₹899,5%,"₹3,416.20",UPI,Cancelled
+ORD1066,2025-06-22,Sanjay,sanjay98@gmail.com,Pune,Backpack,Accessories,4,"₹1,299",10%,"₹4,676.40",Cash,Cancelled
+ORD1067,2025-10-04,Sanjay,sanjay7@gmail.com,Madurai,Keyboard,Electronics,4,₹899,0%,"₹3,596.00",Debit Card,Pending
+ORD1068,2025-01-11,Priya S,priya.s80@gmail.com,,Wireless Mouse,Electronics,2,₹599,5%,"₹1,138.10",Credit Card,Pending
+ORD1069,2025-08-27,Rahul Sharma,rahul.sharma90@gmail.com,Delhi,Keyboard,Electronics,5,₹899,5%,"₹4,270.25",Debit Card,Cancelled
+ORD1070,2025-10-24,Rahul Sharma,rahul.sharma4@gmail.com,Bengaluru,Water Bottle,Home & Kitchen,3,₹349,0%,"₹1,047.00",Debit Card,Returned
+ORD1071,2025-02-22,Sanjay,sanjay90@gmail.com,Coimbatore,Keyboard,Electronics,5,₹899,5%,"₹4,270.25",Debit Card,Delivered
+,2025-12-05,Sneha,sneha48@gmail.com,Chennai,Headphones,Electronics,5,"₹1,799",ten percent,"₹7,645.75",UPI,Cancelled
+ORD1073,2025-07-05,Arun Kumar,arun.kumar82@gmail.com,Mumbai,USB Cable,Electronics,1,unknown,15%,₹169.15,Cash,Pending
+ORD1074,2025-08-27,Sanjay,sanjay56@gmail.com,Hyderabad,Notebook,Stationery,5,₹ 599 ,10,₹420.75,Net Banking,Cancelled
+ORD1075,2025-05-05,Divya N,divya.n97@gmail.com,Coimbatore,Keyboard,Electronics,,₹899,15%,"₹2,292.45",Cash,Returned
+ORD1076,2025-09-07,Divya N,divya.n28@gmail.com,Chennai,USB Cable,Electronics,3,₹199,5%,₹567.15,Debit Card,Cancelled
+ORD1077,2025-09-22,Divya N,divya.n25@gmail.com,Madurai,Notebook,Stationery,5,₹99,0%,₹495.00,UPI,Pending
+ORD1078,2025-08-18,Sanjay,sanjay3@gmail.com,Delhi,Backpack,Accessories,4,"₹1,299",15%,"₹4,416.60",UPI,Cancelled
+ORD1079,2025-08-31,Meena R,meena.r71@gmail.com,Mumbai,Backpack,Accessories,3,"₹1,299",10%,"₹3,507.30",,Cancelled
+ORD1080,2025-06-06,  RAHUL SHARMA  ,sanjay33@gmail.com,Pune,Headphones,Electronics,4,"₹1,799",10%,"₹6,476.40",Credit Card,Delivered
+ORD1081,2025/13/04,Meena R,meena.r28@gmail.com,Pune,Keyboard,Electronics,5,₹899,5%,"₹4,270.25",Cash,Cancelled
+ORD1082,05-21-2025,,sneha47@gmail.com,Madurai,Keyboard,Electronics,2,₹899,10%,"₹1,618.20",Credit Card,Cancelled
+ORD1083,2025-10-11,Arun Kumar,arun.kumar38@gmail.com,Hyderabad,Notebook,Stationery,1,₹99,0%,₹99.00,Credit Card,Returned
+ORD1084,2025-08-14,Priya S,priya.s44@gmail.com,Chennai,Notebook,Stationery,two,₹99,15%,  ,Credit Card,Delivered
+ORD1085,2025-09-09,Karthik,karthik10@gmail.com,Delhi,Keyboard,Electronics,1,₹899,15%,₹764.15,CreditCard,Delivered
+ORD1086,2025-03-02,Rahul Sharma,rahul.sharma72@gmail.com,Hyderabad,Notebook,Stationery,1,₹99,5%,,Cash,Pending
+ORD1087,2025-10-29,Vijay Kumar,vijay.kumar55@gmail.com,,USB Cable,Electronics,4,₹199,10%,₹716.40,Debit Card,Delivered
+ORD1088,05-21-2025,Sneha,sneha11@gmail.com,Bengaluru,Backpack,Accessories,2,"₹1,299",10%,"₹2,338.20",Credit Card,Pending
+ORD1089,2025-08-19,Rahul Sharma,rahul.sharma89@gmail.com,Bengaluru,Water Bottle,Home & Kitchen,1,₹349,15%,₹296.65,Net Banking,Returned
+ORD1090,2025-12-26,Karthik,karthik59@gmail.com,Chennai,Backpack,Accessories,3,"₹1,299",10%,"₹3,507.30",UPI,Pending
+ORD1091,2025-11-28,Karthik,karthik20@gmail.com,Coimbatore,Desk Lamp,Home & Kitchen,1,unknown,5%,₹711.55,Debit Card,Pending
+ORD1092,2025-08-13,Priya S,priya.s16@gmail.com,Chennai,Water Bottle,Home & Kitchen,3,₹349,10%,₹942.30,Cash,Cancelled
+ORD1093,2025-11-03,Sanjay,sanjay6@gmail.com,Madurai,USB Cable,Electronics,4,₹199,0%,₹796.00,Cash,Cancelled
+ORD1094,2025-12-12,Sneha,sneha74@gmail.com,Madurai,Wireless Mouse,Electronics,1,₹599,5%,₹569.05,Net Banking,Delivered
+ORD1095,2025-05-23,,karthik24@gmail.com,Chennai,Water Bottle,Home & Kitchen,4,₹349,15%,"₹1,186.60",Google Pay,Returned
+ORD1096,2025-06-20,Anitha,anitha42@gmail.com,Bengaluru,USB Cable,Electronics,3,₹199,15%,₹507.45,UPI,Pending
+ORD1097,2025-10-09,Divya N,divya.n5@gmail.com,Mumbai,USB Cable,Electronics,3,₹199,15%,₹507.45,Cash,Delivered
+ORD1098,2025-09-21,Divya N,divya.n1@gmail.com,Madurai,Headphones,Electronics,1,"₹1,799",15%,"₹1,529.15",Net Banking,In Progress
+ORD1099,2025-11-15,Sanjay,sanjay97@gmail.com,Chennai,Backpack,Accessories,,"₹1,299",-5%,"₹5,845.50",Cash,Returned
+ORD1100,2025-05-28,Arun Kumar,arun.kumar57@gmail.com,Coimbatore,Notebook,Stationery,5,₹99,5%,₹470.25,Cash,Delivered
+ORD1101,2025-10-10,Arun Kumar,arun.kumar53@gmail.com,Coimbatore,Water Bottle,Home & Kitchen,3,₹349,0%,"₹1,047.00",UPI,Pending
+ORD1102,2025-05-30,,priya.s66@gmail.com,Delhi,Keyboard,Electronics,2,₹899,15%,"₹1,528.30",Debit Card,Returned
+ORD1103,2025-07-16,Anitha,anitha25@gmail.com,Delhi,Backpack,Accessories,4,"₹1,299",5%,"₹4,936.20",Net Banking,Pending
+ORD1104,2025-01-02,Priya S,priya.s37@gmail.com,Madurai,Desk Lamp,Home & Kitchen,3,₹749,10%,"₹2,022.30",Debit Card,Returned
+ORD1105,2025-10-10,,rahul.sharma98@gmail.com,Delhi,USB Cable,Electronics,3,₹199,10%,₹537.30,Net Banking,Returned
+ORD1106,2025-04-30,,,Pune,Backpack,Accessories,2,"₹1,299",15%,"₹2,208.30",UPI,Cancelled
+ORD1107,,Anitha,anitha17@gmail.com,Mumbai,Desk Lamp,Home & Kitchen,2,₹749,15%,"₹1,273.30",,Cancelled
+ORD1108,2025-01-08,Priya S,priya.s93@gmail.com,Delhi,Keyboard,Electronics,,₹899,15%,"₹3,820.75",Credit Card,Returned
+ORD1109,2025-11-16,Rahul Sharma,rahul.sharma89@gmail.com,Bengaluru,USB Cable,Electronics,3,₹199,10%,₹537.30,Cash,Delivered
+ORD1110,2025-11-13,Divya N,divya.n9@gmail.com,Mumbai,Headphones,Electronics,4,"₹1,799",0%,"₹7,196.00",Credit Card,Cancelled
+ORD1111,2025-08-16,Meena R,meena.r22@gmail.com,Bengaluru,Desk Lamp,Home & Kitchen,1,₹749,0%,₹749.00,Debit Card,Delivered
+ORD1112,2025-07-11,Arun Kumar,arun.kumar56@gmail.com,Pune,Wireless Mouse,Electronics,3,₹599,10%,"₹1,617.30",Credit Card,Pending
+ORD1113,2025/13/04,Vijay Kumar,vijay.kumar79@gmail.com,Mumbai,Water Bottle,Home & Kitchen,2,₹349,5%,₹663.10,Cash,Pending
+ORD1114,2025-08-24,Anitha,anitha33@gmail.com,Hyderabad,Backpack,Accessories,4,"₹1,299",10%,"₹4,676.40",UPI,Returned
+ORD1115,2025-10-28,Karthik,karthik39@gmail.com,Hyderabad,Keyboard,Electronics,4,₹899,10%,"₹3,236.40",Cash,Cancelled
+ORD1116,2025-02-24,Anitha,anitha31@gmail.com,Madurai,Backpack,Accessories,4,"₹1,299",,"₹4,416.60",Cash,Cancelled
+ORD1117,2025-05-21,Sneha,sneha2@gmail.com,Madurai,Notebook,Stationery,1,₹99,15%,,Net Banking,Delivered
+ORD1118,2025-04-23,Sneha,sneha82@gmail.com,Delhi,Notebook,Stationery,2,"Rs. 1,299",10%,₹178.20,Credit Card,Cancelled
+ORD1119,12/05/2025,Rahul Sharma,rahul.sharma75@gmail.com,Bengaluru,Wireless Mouse,Electronics,3,₹599,15%,"₹1,527.45",Debit Card,Pending
+ORD1120,2025-04-13,,priya.s17@gmail.com,Madurai,Headphones,Electronics,4,"₹1,799",5%,"₹6,836.20",Net Banking,Cancelled
+ORD1121,2025-06-01,Vijay Kumar,,Madurai,Water Bottle,Home & Kitchen,3,,15%,₹889.95,Debit Card,Delivered
+ORD1122,2025-10-13,Anitha,anitha47@gmail.com,Bengaluru,Water Bottle,Home & Kitchen,2,₹349,15%,  ,UPI,Returned
+ORD1123,2025-12-11,,arun.kumar96@gmail.com,Madurai,Keyboard,Electronics,4,₹899,10%,"₹3,236.40",Debit Card,Returned
+,,Divya N,divya.n72@gmail.com,Bengaluru,Backpack,Accessories,4,"₹1,299",0%,"₹5,196.00",Debit Card,Pending
+ORD1125,2025-03-13,Priya S,priya.s6@gmail.com,Delhi,Notebook,Stationery,4,₹99,0%,₹396.00,UPI,Cancelled
+ORD1126,2025-07-18,Anitha,anitha59@gmail.com,Bengaluru,Keyboard,Electronics,2,₹899,5%,"₹1,708.10",Debit Card,Returned
+ORD1127,2025-11-12,Sneha,sneha53@gmail.com,Hyderabad,Desk Lamp,Home & Kitchen,1,"Rs. 1,299",15%,₹636.65,Debit Card,Delivered
+ORD1128,2025-07-05,Divya N,divya.n13@gmail.com,Coimbatore,USB Cable,Electronics,4,₹199,5%,₹756.20,Debit Card,Cancelled
+ORD1129,2025-08-21,Arun Kumar,,Mumbai,Notebook,Stationery,2,₹99,0%,₹198.00,Credit Card,Delivered
+ORD1130,2025-02-05,Arun Kumar,arun.kumar98@gmail.com,Pune,Backpack,Accessories,2,"Rs. 1,299",-5%,"₹2,468.10",Net Banking,Pending
+ORD1131,2025-11-02,Sneha,sneha1@gmail.com,Coimbatore,Backpack,Accessories,3,"₹1,299",5%,"₹3,702.15",Debit Card,Pending
+ORD1132,2025-03-09,Rahul Sharma,rahul.sharma2@gmail.com,Madurai,Water Bottle,Home & Kitchen,1,₹349,0%,,Debit Card,Pending
+ORD1133,2025-01-27,Sneha,sneha17@gmail.com,Pune,Wireless Mouse,Electronics,2,₹599,10%,,Cash,Delivered
+ORD1134,2025-08-20,Priya S,priya.s65@gmail.com,Delhi,USB Cable,Electronics,3,₹199,0%,₹597.00,Credit Card,Delivered
+ORD1135,2025-09-03,,vijay.kumar52@gmail.com,Madurai,USB Cable,Electronics,1,₹199,0%,₹199.00,Cash,
+ORD1136,2025-11-08,Anitha,anitha19@gmail.com,Delhi,Keyboard,Electronics,1,₹899,10%,₹809.10,UPI,Pending
+ORD1137,2025-08-21,Karthik,karthik65@gmail.com,Pune,Desk Lamp,Home & Kitchen,5,₹749,10%,"₹3,370.50",Net Banking,Returned
+ORD1138,2025-04-27,Priya S,priya.s53@gmail.com,Bengaluru,Backpack,Accessories,4,unknown,15%,"₹4,416.60",Debit Card,Returned
+ORD1139,2025-06-10,Sanjay,sanjay86@gmail.com,Mumbai,Keyboard,Electronics,3,₹899,15%,"₹2,292.45",Debit Card,Cancelled
+ORD1140,2025-02-17,Rahul Sharma,rahul.sharma56@gmail.com,Delhi,Keyboard,Electronics,1,₹899,0%,₹899.00,UPI,Cancelled
+ORD1141,2025-07-01,Rahul Sharma,rahul.sharma86@gmail.com,Chennai,Headphones,Electronics,1,"₹1,799",ten percent,"₹1,529.15",Cash,Delivered
+ORD1142,2025-03-21,,karthik85@gmail.com,Madurai,Headphones,Electronics,1,"₹1,799",ten percent,"₹1,709.05",Cash,Pending
+ORD??,2025-10-21,Priya S,priya.s29@gmail.com,Pune,Headphones,Electronics,1,"₹1,799",10%,"₹1,619.10",Cash,Delivered
+ORD1144,2025-12-26,Sneha,sneha98@gmail.com,Madurai,Wireless Mouse,Electronics,2,₹599,10%,"₹1,078.20",Debit Card,Cancelled
+ORD1145,2025-02-05,Divya N,divya.n19@gmail.com,Hydrabad,Water Bottle,Home & Kitchen,2,₹349,15%,₹593.30,UPI,Delivered
+ORD1146,2025-06-24,Vijay Kumar,vijay.kumar21@gmail.com,Coimbatore,Desk Lamp,Home & Kitchen,4,₹749,15%,"₹2,546.60",Debit Card,Cancelled
+ORD1147,2025-11-13,,divya.n7@gmail.com,Bengaluru,Wireless Mouse,Electronics,2,₹599,5%,"₹1,138.10",UPI,Cancelled
+ORD1148,2025-08-01,,anitha35@gmail.com,Hydrabad,USB Cable,Electronics,two,₹199,15%,₹845.75,Credit Card,Delivered
+ORD1149,2025-09-27,Divya N,divya.n86@gmail.com,Mumbai,Keyboard,Electronics,3,₹899,15%,"₹2,292.45",Debit Card,Delivered
+ORD1150,2025-06-04,Meena R,meena.r28@gmail.com,Mumbai,Wireless Mouse,Electronics,1,unknown,5%,₹569.05,CASH,Cancelled
+ORD1151,2025-08-09,Karthik,karthik23@gmail.com,Pune,Keyboard,Electronics,1,₹899,15%,₹764.15,Credit Card,Returned
+ORD1152,2025-01-22,Vijay Kumar,vijay.kumar56@gmail.com,Coimbatore,Headphones,Electronics,1,"₹1,799",15%,"₹1,529.15",UPI,Returned
+ORD1153,2025-12-30,Priya S,priya.s82@gmail.com,Pune,Desk Lamp,Home & Kitchen,5,,15%,"₹3,183.25",Cash,Cancelled
+ORD1154,2025-11-13,Priya S,priya.s59@gmail.com,Mumbai,Wireless Mouse,Electronics,3,₹599,5%,"₹1,707.15",Debit Card,Delivered
+ORD1155,2025-09-26,Sanjay,sanjay11@gmail.com,chennai,Backpack,Accessories,4,"₹1,299",15%,"₹4,416.60",Cash,Cancelled
+ORD1156,not available,Divya N,divya.n82@gmail.com,Coimbatore,Headphones,Electronics,2,"₹1,799",0%,missing,UPI,Pending
+ ord-duplicate ,2025-03-16,  VIJAY KUMAR  ,user@@gmail.com,Pune,Water Bottle,Home & Kitchen,2,₹349,,missing,Credit Card,Pending
+ORD1158,2025-08-26,Sneha,sneha97@gmail.com,Hyderabad,Keyboard,Electronics,,₹899,15%,"₹1,528.30",Net Banking,Returned
+ORD1159,2025-02-04,Sneha,sneha61@gmail.com,Pune,Headphones,Electronics,2,"₹1,799",15%,"₹3,058.30",Cash,delivered
+ORD1160,2025-06-08,Karthik,karthik60@gmail.com,,Headphones,Electronics,5,"₹1,799",,"₹8,995.00",Cash,Delivered
+ORD1161,2025-11-11,Arun Kumar,arun.kumar77@gmail.com,Pune,Notebook,Stationery,1,₹99,0%,₹99.00,Net Banking,Returned
+ORD1162,2025-06-14,Anitha,anitha78@gmail.com,Chennai,USB Cable,Electronics,5,₹199,5%,₹945.25,Google Pay,delivered
+ORD1163,2025-09-16,Arun Kumar,arun.kumar83@gmail.com,Delhi,Keyboard,Electronics,3,₹899,0%,"₹2,697.00",Credit Card,Delivered
+ORD1164,2025-07-06,Meena R,meena.r48@gmail.com,Delhi,USB Cable,Electronics,5,₹199,5%,₹945.25,Debit Card,Returned
+ORD1165,2025-06-18,  SNEHA  ,sanjay13@gmail.com,,Wireless Mouse,Electronics,3,₹599,0%,"₹1,797.00",Net Banking,Returned
+ORD1166,2025-10-26,Karthik,karthik85@gmail.com,Madurai,Water Bottle,Home & Kitchen,3,₹349,0%,"₹1,047.00",Credit Card,Cancelled
+ORD1167,2025-06-08,Karthik,karthik72@gmail.com,Bangal ore,Water Bottle,Home & Kitchen,5,₹349,0%,"₹1,745.00",Cash,Cancelled
+ORD1168,2025-01-10,Rahul Sharma,rahul.sharma47@gmail.com,Bengaluru,Desk Lamp,Home & Kitchen,5,"Rs. 1,299",10%,"₹3,370.50",Debit Card,Pending
+ORD1169,2025-03-12,Meena R,meena.r20@gmail.com,,USB Cable,Electronics,2,₹199,5%,₹378.10,UPI,Cancelled
+ORD1170,2025-11-02,Priya S,priya.s49@gmail.com,Chennai,Headphones,Electronics,5,"₹1,799",5%,"₹8,545.25",Credit Card,Pending
+ORD1171,2025-07-06,Rahul Sharma,rahul.sharma87@gmail.com,Hyderabad,USB Cable,Electronics,1,₹199,15%,₹169.15,Credit Card,Returned
+ORD1172,2025-06-08,Sneha,sneha61@gmail.com,Madurai,USB Cable,Electronics,2,₹199,5%,₹378.10,Credit Card,Cancelled
+ORD1173,2025-09-15,Sneha,sneha68@gmail.com,Delhi,USB Cable,Electronics,3,,15%,₹507.45,,Pending
+ORD1174,2025-07-10,Meena R,meena.r71@gmail.com,Hyderabad,Notebook,Stationery,1,₹99,15%,₹84.15,UPI,Delivered
+ORD1175,2025-09-20,Karthik,karthik19@gmail.com,Bengaluru,Water Bottle,Home & Kitchen,3,₹349,,₹889.95,Cash,DELIVERD
+ORD1176,2025-01-28,Meena R,meena.r51@gmail.com,Delhi,Headphones,Electronics,1,"₹1,799",15%,"₹1,529.15",Net Banking,Cancelled
+ORD1177,2025/13/04,Meena R,meena.r41@gmail.com,Mumbai,Keyboard,Electronics,3,₹899,5%,"₹2,562.15",,Cancelled
+ORD1178,2025-12-23,Rahul Sharma,rahul.sharma18@gmail.com,Hyderabad,Wireless Mouse,Electronics,3,₹599,15%,"₹1,527.45",Cash,Returned
+ORD1179,2025-04-21,Sneha,sneha20@gmail.com,Chennai,Keyboard,Electronics,1,₹899,10%,₹809.10,Net Banking,Returned
+ORD1180,2025-01-25,Priya S,priya.s31@gmail.com,Madurai,Backpack,Accessories,3,"₹1,299",0%,"₹3,897.00",Cash,Returned
+ORD1181,2025-11-20,Priya S,,Bengaluru,USB Cable,Electronics,5,₹199,0%,₹995.00,Net Banking,Pending
+ORD1182,2025-05-04,Rahul Sharma,rahul.sharma74@gmail.com,Madurai,Desk Lamp,Home & Kitchen,1,₹749,10%,₹674.10,Cash,Pending
+ORD1183,2025-07-19,Priya S,priya.s61@gmail.com,Pune,Keyboard,Electronics,5,₹899,0%,  ,UPI,Returned
+ORD1184,not available,,divya.n31@gmail.com,Madurai,Wireless Mouse,Electronics,3,₹599,0%,"₹1,797.00",UPI,Cancelled
+ORD1185,2025-11-26,,rahul.sharma23@gmail.com,Hydrabad,Headphones,Electronics,,"₹1,799",10%,"₹8,095.50",Cash,DELIVERD
+ORD1186,2025-05-31,Rahul Sharma,rahul.sharma26@gmail.com,Hyderabad,Keyboard,Electronics,4,₹899,0%,"₹3,596.00",upi,Pending
+ORD1187,2025-10-06,Arun Kumar,user@@gmail.com,Pune,Notebook,Stationery,5,₹99,15%,₹420.75,Debit Card,Delivered
+ORD1188,2025-05-20,Meena R,meena.r16@gmail.com,Madurai,Headphones,Electronics,1,"₹1,799",10%,"₹1,619.10",Debit Card,Returned
+ORD1189,2025-09-12,Sanjay,,Delhi,Desk Lamp,Home & Kitchen,3,₹749,5%,"₹2,134.65",Cash,Cancelled
+ORD1190,2025-08-09,Vijay Kumar,vijay.kumar78@gmail.com,Madurai,Keyboard,Electronics,4,₹899,0%,"₹3,596.00",Credit Card,Cancelled
+ORD1191,2025-06-06,Divya N,divya.n58@gmail.com,Bengaluru,Keyboard,Electronics,3,₹899,10%,"₹2,427.30",Net Banking,Returned
+ORD1192,2025-06-30,Rahul Sharma,rahul.sharma79@gmail.com,Delhi,Headphones,Electronics,4,"₹1,799",0%,"₹7,196.00",Cash,Cancelled
+ORD1193,2025-01-16,Arun Kumar,arun.kumar19@gmail.com,Bengaluru,Desk Lamp,Home & Kitchen,3,₹749,5%,"₹2,134.65",Net Banking,Returned
+ORD1194,2025-07-05,Arun Kumar,arun.kumar50@gmail.com,Hyderabad,Keyboard,Electronics,2,₹899,10%,"₹1,618.20",Net Banking,Delivered
+ORD1195,2025-08-16,Sneha,sneha98@gmail.com,Hyderabad,USB Cable,Electronics,3,₹199,10%,₹537.30,UPI,Pending
+ORD1196,2025-05-08,Vijay Kumar,vijay.kumar15@gmail.com,Pune,Desk Lamp,Home & Kitchen,3,₹749,-5%,"₹2,022.30",UPI,Pending
+ORD1197,2025-12-27,Anitha,anitha58@gmail.com,chennai,Keyboard,Electronics,3,₹899,10%,"₹2,427.30",Credit Card,Cancelled
+ORD1198,2025-08-20,Anitha,anitha23@gmail.com, CHENNAI ,Keyboard,Electronics,2,₹899,0%,"₹1,798.00",Cash,Delivered
+ORD1199,2025-06-03,Divya N,user@@gmail.com,Pune,Keyboard,Electronics,5,₹899,10%,"₹4,045.50",Credit Card,
+ORD1200,2025-05-02,  SNEHA  ,vijay.kumar64@gmail.com,Coimbatore,Keyboard,Electronics,2,₹899,5%,"₹1,708.10",UPI,Cancelled
+ORD1008,2025-12-26,Rahul Sharma,rahul.sharma88@gmail.com,Bangal ore,Headphones,Electronics,2,"₹1,799",10%,"₹3,238.20",UPI,Pending
+ORD1025,2025-04-08,Sanjay,sanjay69@gmail.com,Pune,Keyboard,Electronics,-1,₹899,5%,"₹1,708.10",Cash,Pending
+ORD1059,2025-02-09,Vijay Kumar,vijay.kumar92@gmail.com,Delhi,Backpack,Accessories,3,"₹1,299",15%,"₹3,312.45",Debit Card,Pending
+ORD1104,2025-01-02,Priya S,priya.s37@gmail.com,Madurai,Desk Lamp,Home & Kitchen,3,₹749,10%,"₹2,022.30",Debit Card,Returned
+ORD1150,2025-06-04,Meena R,meena.r28@gmail.com,Mumbai,Wireless Mouse,Electronics,1,unknown,5%,₹569.05,CASH,Cancelled
