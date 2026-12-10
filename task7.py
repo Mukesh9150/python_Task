@@ -1,48 +1,48 @@
-# import numpy as np
+import numpy as np
 
 
-# data = np.array([10,20,30])
-# print(data)
+data = np.array([10,20,30])
+print(data)
 
-# # add 
+# add 
 
-# print(data +10)
+print(data +10)
 
-# # sub
+# sub
 
-# print(data-5)
+print(data-5)
 
-# # multip
+# multip
 
-# print(data*2)
+print(data*2)
 
-# # division
+# division
 
-# print(data/2)
+print(data/2)
 
-# # power
+# power
 
-# print(data**2)
+print(data**2)
 
-# # sum
+# sum
 
-# print(data.sum())
+print(data.sum())
 
-# # mean
+# mean
 
-# print(data.mean())
+print(data.mean())
 
-# # max
+# max
 
-# print(data.max())
+print(data.max())
 
-# # min
+# min
 
-# print(data.min())
+print(data.min())
 
-# # sd
+# sd
 
-# print(data.std())
+print(data.std())
 
 
 for _ in range (3):
