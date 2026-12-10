@@ -43,13 +43,3 @@ print(data.min())
 # sd
 
 print(data.std())
-
-
-
-<<<<<<< HEAD
-=======
-
-print("end task")
->>>>>>> 2dad8ee45badfbff328cdbf2ef895f8ce833f499
-
-
